@@ -74,4 +74,4 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 # Socials
 
-• Discord Accounts: [@wextraaaaa](https://discord.com/users/1086088658676875345) OR [@verycoolmf](https://discord.com/users/1158562927155089408) OR [@.very_cool_mf.](https://discord.com/users/1307850885740892255)
+• Discord Accounts: [@wextraaaaa (main)](https://discord.com/users/1086088658676875345) OR [@verycoolmf (alt #1)](https://discord.com/users/1158562927155089408) OR [@.very_cool_mf. (alt #2)](https://discord.com/users/1307850885740892255)

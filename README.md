@@ -32,40 +32,40 @@ In my free time, I primarily make things in python but I also dabble in Luau and
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-21%20hrs%2027%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-319.41%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-319.53%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 7.8 kB Used in GitHub's Storage 
+> 📦 18.0 kB Used in GitHub's Storage 
  > 
-> 🏆 44 Contributions in the Year 2026
+> 🏆 57 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 19 Public Repositories 
  > 
-> 🔑 33 Private Repositories 
+> 🔑 34 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                98 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
-🌆 Daytime                242 commits         ███████████░░░░░░░░░░░░░░   42.23 % 
-🌃 Evening                183 commits         ████████░░░░░░░░░░░░░░░░░   31.94 % 
-🌙 Night                  50 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
+🌞 Morning                98 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+🌆 Daytime                254 commits         ███████████░░░░░░░░░░░░░░   43.42 % 
+🌃 Evening                183 commits         ████████░░░░░░░░░░░░░░░░░   31.28 % 
+🌙 Night                  50 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   100 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
-Tuesday                  56 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-Wednesday                81 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Thursday                 80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-Friday                   120 commits         █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
-Saturday                 87 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Monday                   100 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
+Tuesday                  56 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+Wednesday                93 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
+Thursday                 80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Friday                   120 commits         █████░░░░░░░░░░░░░░░░░░░░   20.51 % 
+Saturday                 87 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 ```
 
 
@@ -90,11 +90,11 @@ No Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   24 repos            ███████████████░░░░░░░░░░   61.54 % 
-HTML                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-Lua                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
-TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Python                   24 repos            ███████████████░░░░░░░░░░   60.00 % 
+HTML                     8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Lua                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
 ```
 
 
@@ -104,7 +104,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/QwertyL0L/QwertyL0L/main/assets/bar_graph.png)
 
 
- Last Updated on 12/30/26 05:54:57 AM UTC
+ Last Updated on 12/31/26 05:56:30 AM UTC
 <!--END_SECTION:waka-->
 
 # What Inspired me to Code:
